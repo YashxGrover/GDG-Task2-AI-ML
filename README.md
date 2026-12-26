@@ -17,47 +17,14 @@ The dataset contains 891 rows and 12 columns, including age, sex, ticket class, 
 
 ## Project structure
 
-| File                            | Work done                                             |
-| ------------------------------- | ----------------------------------------------------- |
-| `part01_load.py`                | Load and explore the dataset                          |
-| `part02_inspect.py`             | Check missing values and duplicates                   |
-| `part03_clean.py`               | Clean the data                                        |
-| `part04_stats.py`               | Calculate basic statistics                            |
-| `part05_visualize.py`           | Create five visualizations                            |
-| `part06_correlation.py`         | Create the correlation heatmap                        |
-| `part07_observations.py`        | Generate five observations                            |
-| `main.py`                       | Run all seven parts                                   |
+| File | Work done |
+| ---- | --------- |
+
 | `AIML_Task_2_Titanic_EDA.ipynb` | Complete notebook with code, outputs and explanations |
 
 ## How to run
 
 Open Terminal in the project folder and set up a Python environment:
-
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-```
-
-Run all seven parts:
-
-```bash
-python main.py
-```
-
-To show the graph windows while running:
-
-```bash
-python main.py --show
-```
-
-To use a local CSV instead of the online dataset:
-
-```bash
-python main.py --csv /path/to/titanic.csv
-```
-
-The generated graphs and observations are saved in `outputs/`.
 
 To view the notebook:
 
