@@ -1,56 +1,79 @@
-# Titanic EDA — AI/ML Foundation Task 2
+# Titanic EDA - AI/ML Task 2
 
-An exploratory data analysis project using NumPy, Pandas, Matplotlib and Seaborn. The Jupyter notebook contains the seven assignment sections, graphs and written findings. The Python implementation reproduces the same workflow without Jupyter.
+This is my GDG AI/ML foundation assignment. I used the Titanic dataset to learn how to explore, clean and visualize data in Python. The project has a Jupyter notebook and separate Python files for each part of the analysis.
 
-## Setup
+## Libraries
 
-From this project folder:
+- NumPy - numerical calculations
+- Pandas - data cleaning and analysis
+- Matplotlib - graphs
+- Seaborn - statistical visualizations
 
-```sh
+## Dataset
+
+[Titanic CSV](https://raw.githubusercontent.com/datasciencedojo/datasets/master/titanic.csv)
+
+The dataset contains 891 rows and 12 columns, including age, sex, ticket class, fare and survival status.
+
+## Project structure
+
+| File | Work done |
+| --- | --- |
+| `part01_load.py` | Load and explore the dataset |
+| `part02_inspect.py` | Check missing values and duplicates |
+| `part03_clean.py` | Clean the data |
+| `part04_stats.py` | Calculate basic statistics |
+| `part05_visualize.py` | Create five visualizations |
+| `part06_correlation.py` | Create the correlation heatmap |
+| `part07_observations.py` | Generate five observations |
+| `main.py` | Run all seven parts |
+| `AIML_Task_2_Titanic_EDA.ipynb` | Complete notebook with code, outputs and explanations |
+| `requirements.txt` | Required Python libraries |
+
+## How to run
+
+Open Terminal in the project folder and set up a Python environment:
+
+```bash
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
 
-## Run
+Run all seven parts:
 
-```sh
+```bash
 python main.py
 ```
 
-The default source is the [Titanic CSV](https://raw.githubusercontent.com/datasciencedojo/datasets/master/titanic.csv). To use a downloaded CSV instead:
+To show the graph windows while running:
 
-```sh
+```bash
+python main.py --show
+```
+
+To use a local CSV instead of the online dataset:
+
+```bash
 python main.py --csv /path/to/titanic.csv
 ```
 
-Use `--show` to display charts interactively. Otherwise, the seven PNG charts and observations are saved to `outputs/`.
+The generated graphs and observations are saved in `outputs/`.
 
-To open the official submission notebook, run `python -m notebook` and open `AIML_Task_2_Titanic_EDA.ipynb`. Restart the kernel and run all cells before submitting.
+To view the notebook:
 
-## Structure
-
-| Module | Purpose |
-|---|---|
-| `src/part01_load.py` | Load and explore the data |
-| `src/part02_inspect.py` | Missing data and duplicates |
-| `src/part03_clean.py` | Clean the dataset |
-| `src/part04_stats.py` | Descriptive statistics |
-| `src/part05_visualize.py` | Five visualizations |
-| `src/part06_correlation.py` | Correlation matrix and heatmap |
-| `src/part07_observations.py` | Five evidence-based observations |
-| `main.py` | Execute all seven modules in order |
-
-The CSV is loaded only once. Each module receives the data or statistics it needs as function arguments; the original DataFrame is preserved. Each module imports its own dependencies, which Python caches during a run.
-
-## Interpretation
-
-Missing ages are estimated using medians grouped by passenger class and sex. Embarked is filled using its mode. HasCabin indicates whether cabin information is recorded. Correlation does not imply causation.
-
-## Test
-
-```sh
-python -m unittest discover -s tests
+```bash
+python -m notebook
 ```
 
-The test uses synthetic data to verify the pipeline without an internet connection.
+Open `AIML_Task_2_Titanic_EDA.ipynb` and run the cells in order.
+
+## Main findings
+
+- 342 out of 891 passengers in the dataset survived (38.38%).
+- Female passengers had a higher survival rate than male passengers.
+- First-class passengers had the highest survival rate among the ticket classes.
+- Missing age values were filled using group medians; this means some ages are estimates.
+- Ticket fares varied considerably by passenger class.
+
+This project helped me practice DataFrames, missing-value handling, grouping, statistics, graphs and correlation. Correlation does not prove causation.
