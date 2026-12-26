@@ -17,18 +17,17 @@ The dataset contains 891 rows and 12 columns, including age, sex, ticket class, 
 
 ## Project structure
 
-| File | Work done |
-| --- | --- |
-| `part01_load.py` | Load and explore the dataset |
-| `part02_inspect.py` | Check missing values and duplicates |
-| `part03_clean.py` | Clean the data |
-| `part04_stats.py` | Calculate basic statistics |
-| `part05_visualize.py` | Create five visualizations |
-| `part06_correlation.py` | Create the correlation heatmap |
-| `part07_observations.py` | Generate five observations |
-| `main.py` | Run all seven parts |
+| File                            | Work done                                             |
+| ------------------------------- | ----------------------------------------------------- |
+| `part01_load.py`                | Load and explore the dataset                          |
+| `part02_inspect.py`             | Check missing values and duplicates                   |
+| `part03_clean.py`               | Clean the data                                        |
+| `part04_stats.py`               | Calculate basic statistics                            |
+| `part05_visualize.py`           | Create five visualizations                            |
+| `part06_correlation.py`         | Create the correlation heatmap                        |
+| `part07_observations.py`        | Generate five observations                            |
+| `main.py`                       | Run all seven parts                                   |
 | `AIML_Task_2_Titanic_EDA.ipynb` | Complete notebook with code, outputs and explanations |
-| `requirements.txt` | Required Python libraries |
 
 ## How to run
 
