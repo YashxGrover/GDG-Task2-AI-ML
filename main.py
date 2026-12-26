@@ -1,8 +1,13 @@
 import argparse
 from pathlib import Path
 
-from src import (part01_load, part02_inspect, part03_clean, part04_stats,
-                 part05_visualize, part06_correlation, part07_observations)
+import part01_load
+import part02_inspect
+import part03_clean
+import part04_stats
+import part05_visualize
+import part06_correlation
+import part07_observations
 
 
 def main(source=part01_load.DATA_URL, output_dir=Path('outputs'), show=False):
