@@ -1,6 +1,6 @@
 import matplotlib.pyplot as plt
 import seaborn as sns
-from .part05_visualize import save_plot
+from part05_visualize import save_plot
 
 
 def run(df, output_dir, show=False):
